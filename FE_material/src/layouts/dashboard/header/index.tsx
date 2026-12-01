@@ -83,7 +83,7 @@ export default function Header({ onOpenNav, isHorizontal = false }: Props) {
         <IconButton sx={{ width: 40, height: 40 }}>
           <Box
             component="img"
-            src="/assets/icons/flags/ic_flag_en.svg"
+            src={`${import.meta.env.BASE_URL}assets/icons/flags/ic_flag_en.svg`}
             alt="EN"
             sx={{ width: 24, height: 24, borderRadius: '50%' }}
             onError={(e) => {

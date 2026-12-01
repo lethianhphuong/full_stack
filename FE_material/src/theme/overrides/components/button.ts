@@ -99,6 +99,7 @@ export function button(theme: Theme) {
         }),
       }),
       ...(mediumSize && {
+        height: 32, // cùng chiều cao với field (giống qla)
         paddingLeft: 12,
         paddingRight: 12,
         ...(textVariant && {

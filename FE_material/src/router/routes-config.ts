@@ -57,6 +57,7 @@ const ICONS = {
   pageContainer: "solar:layers-minimalistic-bold-duotone",
   searchableTable: "solar:table-bold-duotone",
   router: "solar:tuning-2-bold-duotone",
+  map: "solar:map-bold-duotone",
 };
 
 // ----------------------------------------------------------------------
@@ -75,6 +76,20 @@ export const staticRoutesConfig: RouteSectionConfig[] = [
         icon: ICONS.dashboard,
         element: () => import("@/pages/dashboard"),
         index: true, // Đây cũng là index route cho /dashboard
+        children: [
+          {
+            // Mục menu trỏ về chính trang chủ (route đã khai báo ở mục cha)
+            id: "trang-chu-lanh-dao",
+            title: "Trang chủ lãnh đạo",
+            path: "trang-chu",
+          },
+          {
+            id: "ban-do-34-tinh",
+            title: "Bản đồ 34 tỉnh",
+            path: "ban-do-34-tinh",
+            element: () => import("@/pages/ban-do"),
+          },
+        ],
       },
     ],
   },

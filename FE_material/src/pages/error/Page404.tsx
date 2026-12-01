@@ -32,7 +32,7 @@ export default function Page404() {
 
         <Box
           component="img"
-          src="/assets/illustrations/illustration_404.svg"
+          src={`${import.meta.env.BASE_URL}assets/illustrations/illustration_404.svg`}
           sx={{
             mx: 'auto',
             height: 260,

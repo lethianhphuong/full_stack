@@ -30,7 +30,7 @@ const NOTIFICATIONS = [
     id: '2',
     title: 'Sylvan King',
     description: 'đã trả lời bình luận của bạn trên Minimal',
-    avatar: '/assets/images/avatar/avatar_2.jpg',
+    avatar: `${import.meta.env.BASE_URL}assets/images/avatar/avatar_2.jpg`,
     type: 'friend_interactive',
     createdAt: new Date(Date.now() - 2 * 60 * 60 * 1000),
     isUnRead: true,
